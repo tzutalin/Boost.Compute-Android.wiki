@@ -3,11 +3,31 @@
 
 * Generate random 10000 numbers to sort
 
-```
-Device            | Compute Devices Name |  GPU type  | Compute_units | Time Cost using compute::sort | Time Cost using std::sort
+<table style="width:100%">
+  <tr>
+    <td>Device</td>
+    <td>Compute Devices Name</td>
+    <td>GPU type</td>
+    <td>Compute_units</td>
+    <td>Time Cost using compute::sort</td>
+    <td>Time Cost using std::sort</td>
+  </tr>
 
-Asus ZenPad Z581C | Intel(R) HD Graphics |          4 |            12 |                  0.694846 sec |     0.001183 sec
+  <tr>
+    <td>Asus ZenPad Z581C</td>
+    <td>Intel(R) HD Graphics</td>
+    <td>4</td>
+    <td>12</td>
+    <td>0.694846 sec</td>
+    <td>0.001183</td>
+  </tr>
 
-HTC Desire Eye    |  QUALCOMM Adreno(TM) |          4 |             4 |                    1.0061 sec |     0.00234 sec
-
-```
+  <tr>
+    <td>HTC Desire Eye</td>
+    <td>QUALCOMM Adreno(TM)</td>
+    <td>4</td>
+    <td>4</td>
+    <td>1.0061</td>
+    <td>0.00234</td>
+  </tr>
+</table>
